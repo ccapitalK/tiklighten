@@ -408,6 +408,17 @@ do
   table_eq(row_scopes("lua", lines, 6), { "function", "if" }, "Lua else body")
 end
 
+-- Basic regression check on C/D function body highlighting
+do
+  local lines = {
+      "int main() {",
+      "    int x = 3;",
+      "}",
+  }
+  table_eq(row_scopes("c", lines, 1), {"function"}, "C function")
+  table_eq(row_scopes("d", lines, 1), {"function"}, "D function")
+end
+
 print(("\n%d passed, %d failed"):format(passed, failed))
 if failed > 0 then
   os.exit(1)

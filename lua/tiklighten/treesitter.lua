@@ -311,7 +311,6 @@ local LANG_DEFS = {
       conditional_statement = "other",
     },
     alternative_clauses = {
-      function_body = true,
       catch_statement = true,
       finally_statement = true,
     },
