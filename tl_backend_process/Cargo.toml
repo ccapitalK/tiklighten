@@ -3,7 +3,7 @@ name = "tl_backend_process"
 version = "0.1.0"
 edition = "2024"
 description = "Tiktoken token highlighter"
-license = "MIT"
+license = "GPL-2.0-only"
 
 [dependencies]
 serde = { version = "1", features = ["derive", "rc"] }
